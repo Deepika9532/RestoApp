@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="RestoApp – Authentic Russian Cuisine. Good Food. Good Mood.">
+  <title>Resto App</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header__inner">
+      <a class="logo" href="#">
+        <img class="logo__image" src="./images/logo.png" alt="RestoApp logo">
+        <span class="logo__text">
+          <span class="logo__name">RestoApp</span>
+          <span class="logo__tagline">Good Food. Good Mood.</span>
+        </span>
+      </a>
+      <nav class="nav">
+        <ul class="nav__list">
+          <li class="nav__item"><a class="nav__link nav__link_active" href="#">Home</a></li>
+          <li class="nav__item"><a class="nav__link" href="#">About Us</a></li>
+          <li class="nav__item"><a class="nav__link" href="#menu">Our Menu</a></li>
+          <li class="nav__item"><a class="nav__link" href="#">Gallery</a></li>
+          <li class="nav__item"><a class="nav__link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="contacts">
+        <span class="contacts__label">Reservations</span>
+        <span class="contacts__value">Contact details coming soon</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="menu" id="menu">
+      <h1 class="menu__title">Explore Authentic Russian Cuisine</h1>
+      <p class="menu__description">Discover the rich flavors of Russia through traditional dishes, comforting soups, delicious pancakes, grilled specialties, homemade desserts, and refreshing beverages.</p>
+      <ul class="menu__list">
+        <li class="menu__item"><a class="card card_type_dishes" href="#"><span class="card__title">Traditional Dishes</span></a></li>
+        <li class="menu__item"><a class="card card_type_soups" href="#"><span class="card__title">Soups</span></a></li>
+        <li class="menu__item"><a class="card card_type_pancakes" href="#"><span class="card__title">Pancakes</span></a></li>
+        <li class="menu__item"><a class="card card_type_grilled" href="#"><span class="card__title">Grilled Food</span></a></li>
+        <li class="menu__item"><a class="card card_type_desserts" href="#"><span class="card__title">Desserts</span></a></li>
+        <li class="menu__item"><a class="card card_type_beverages" href="#"><span class="card__title">Beverages</span></a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="footer__inner">
+      <p class="footer__brand">RestoApp — Authentic Russian Cuisine</p>
+      <p class="footer__tagline">Good Food. Good Mood.</p>
+    </div>
+  </footer>
+
+  <script src="./js/script.js"></script>
+</body>
+</html>
