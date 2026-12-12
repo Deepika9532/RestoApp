@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # RestoApp – Authentic Russian Cuisine
 
 **Tagline:** Good Food. Good Mood.
@@ -48,3 +49,6 @@ RestoApp/
 
 ## Run
 Open the folder in VS Code and open `index.html` in a browser (or use the Live Server extension).
+=======
+# RestoApp
+>>>>>>> aa276f3ff4a3f97d759c86e7ea3ad8776bd67f0d
