@@ -1,62 +1,82 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="RestoApp – Authentic Russian Cuisine. Good Food. Good Mood.">
-  <title>Resto App</title>
+  <title>RestoApp – Authentic Russian Cuisine | Good Food. Good Mood.</title>
+  <meta name="description" content="RestoApp is a Russian restaurant serving borscht, pelmeni, blini, shashlik, honey cake and traditional drinks.">
+  <meta property="og:title" content="RestoApp – Authentic Russian Cuisine | Good Food. Good Mood.">
+  <meta property="og:description" content="RestoApp is a Russian restaurant serving borscht, pelmeni, blini, shashlik, honey cake and traditional drinks.">
+  <meta property="og:image" content="images/hero-borscht.jpg">
+  <meta name="theme-color" content="#141414">
+  <link rel="icon" href="images/logo.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Montserrat:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="header">
     <div class="header__inner">
-      <a class="logo" href="#">
-        <img class="logo__image" src="./images/logo.png" alt="RestoApp logo">
-        <span class="logo__text">
-          <span class="logo__name">RestoApp</span>
-          <span class="logo__tagline">Good Food. Good Mood.</span>
-        </span>
+      <a class="logo" href="index.html" aria-label="RestoApp home">
+        <img class="logo__image" src="images/logo.png" alt="RestoApp – Authentic Russian Cuisine">
+        <span class="logo__text"><span class="logo__name">RestoApp</span><span class="logo__tagline">Good Food. Good Mood.</span></span>
       </a>
-      <nav class="nav">
-        <ul class="nav__list">
-          <li class="nav__item"><a class="nav__link nav__link_active" href="#">Home</a></li>
-          <li class="nav__item"><a class="nav__link" href="#">About Us</a></li>
-          <li class="nav__item"><a class="nav__link" href="#menu">Our Menu</a></li>
-          <li class="nav__item"><a class="nav__link" href="#">Gallery</a></li>
-          <li class="nav__item"><a class="nav__link" href="#contact">Contact</a></li>
-        </ul>
-      </nav>
-      <div class="contacts">
-        <span class="contacts__label">Reservations</span>
-        <span class="contacts__value">Contact details coming soon</span>
-      </div>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span><span></span><span></span></button>
+      <nav class="nav" id="site-nav" aria-label="Main navigation"><ul class="nav__list"><li><a class="nav__link is-active" href="index.html" aria-current="page">Home</a></li><li><a class="nav__link" href="about.html">About Us</a></li><li><a class="nav__link" href="menu.html">Our Menu</a></li><li><a class="nav__link" href="gallery.html">Gallery</a></li><li><a class="nav__link" href="contact.html">Contact</a></li></ul></nav>
+      <a class="button button--small header__cta" href="contact.html">Book a table</a>
     </div>
   </header>
-
-  <main class="main">
-    <section class="menu" id="menu">
-      <h1 class="menu__title">Explore Authentic Russian Cuisine</h1>
-      <p class="menu__description">Discover the rich flavors of Russia through traditional dishes, comforting soups, delicious pancakes, grilled specialties, homemade desserts, and refreshing beverages.</p>
-      <ul class="menu__list">
-        <li class="menu__item"><a class="card card_type_dishes" href="#"><span class="card__title">Traditional Dishes</span></a></li>
-        <li class="menu__item"><a class="card card_type_soups" href="#"><span class="card__title">Soups</span></a></li>
-        <li class="menu__item"><a class="card card_type_pancakes" href="#"><span class="card__title">Pancakes</span></a></li>
-        <li class="menu__item"><a class="card card_type_grilled" href="#"><span class="card__title">Grilled Food</span></a></li>
-        <li class="menu__item"><a class="card card_type_desserts" href="#"><span class="card__title">Desserts</span></a></li>
-        <li class="menu__item"><a class="card card_type_beverages" href="#"><span class="card__title">Beverages</span></a></li>
+  <main id="main">
+    <section class="hero" style="background-image:linear-gradient(90deg,rgba(12,10,9,.92) 0%,rgba(12,10,9,.7) 50%,rgba(12,10,9,.35) 100%),url(images/hero-borscht.jpg)">
+      <div class="hero__inner reveal">
+        <p class="eyebrow">RestoApp · Good Food. Good Mood.</p>
+        <h1 class="hero__title">Experience the Authentic Taste of Russia</h1>
+        <p class="hero__text">From steaming borscht and hand-made pelmeni to layered honey cake and berry mors, RestoApp brings traditional Russian recipes to a warm, welcoming table.</p>
+        <div class="hero__actions"><a class="button" href="menu.html">Explore Our Menu</a><a class="button button--ghost" href="about.html">Discover Our Story</a></div>
+      </div>
+    </section>
+    <div class="stripe" aria-hidden="true"></div>
+    <section class="section">
+      <div class="section-head"><p class="eyebrow">From our kitchen</p><h2 class="section-title">Featured Russian Dishes</h2><p class="section-lead">A taste of the classics our guests come back for.</p></div>
+      <ul class="dish-grid dish-grid--3"><li class="dish"><img class="dish__image" src="images/food_items/traditional-dishes/beef-stroganoff.jpg" alt="Beef Stroganoff" loading="lazy" width="900" height="675"><div class="dish__body"><h3 class="dish__name">Beef Stroganoff</h3><p class="dish__text">Tender beef strips in a creamy mushroom and sour cream sauce.</p></div></li><li class="dish"><img class="dish__image" src="images/food_items/soups/traditional-soups/borscht.jpg" alt="Borscht" loading="lazy" width="900" height="675"><div class="dish__body"><h3 class="dish__name">Borscht</h3><p class="dish__text">Beetroot soup with cabbage and beef, served with smetana.</p></div></li><li class="dish"><img class="dish__image" src="images/food_items/pancakes/traditional-blini/classic-russian-blini.jpg" alt="Classic Russian Blini" loading="lazy" width="900" height="675"><div class="dish__body"><h3 class="dish__name">Classic Russian Blini</h3><p class="dish__text">Thin, buttery traditional blini.</p></div></li><li class="dish"><img class="dish__image" src="images/food_items/grilled-food/traditional-shashlik/beef-shashlik.jpg" alt="Beef Shashlik" loading="lazy" width="900" height="675"><div class="dish__body"><h3 class="dish__name">Beef Shashlik</h3><p class="dish__text">Marinated beef skewers grilled over an open flame.</p></div></li><li class="dish"><img class="dish__image" src="images/food_items/desserts/traditional-cakes/medovik-honey-cake.jpg" alt="Medovik (Honey Cake)" loading="lazy" width="900" height="675"><div class="dish__body"><h3 class="dish__name">Medovik (Honey Cake)</h3><p class="dish__text">Layered honey cake with sour cream frosting.</p></div></li><li class="dish"><img class="dish__image" src="images/food_items/beverages/traditional-fruit-drinks/cranberry-mors.jpg" alt="Cranberry Mors" loading="lazy" width="900" height="675"><div class="dish__body"><h3 class="dish__name">Cranberry Mors</h3><p class="dish__text">Traditional berry drink, lightly sweet.</p></div></li></ul>
+      <div class="section__action"><a class="button button--ghost" href="menu.html">View the full menu</a></div>
+    </section>
+    <section class="section section--alt">
+      <div class="section-head"><p class="eyebrow">Browse</p><h2 class="section-title">Popular Food Categories</h2><p class="section-lead">Six categories, from hearty mains to refreshing drinks.</p></div>
+      <ul class="cards"><li><a class="card" href="menu.html#traditional-dishes" style="background-image:url(images/category-1.jpg)"><span class="card__title">Traditional Dishes</span></a></li><li><a class="card" href="menu.html#soups" style="background-image:url(images/category-2.jpg)"><span class="card__title">Soups</span></a></li><li><a class="card" href="menu.html#pancakes" style="background-image:url(images/category-3.jpg)"><span class="card__title">Pancakes</span></a></li><li><a class="card" href="menu.html#grilled-food" style="background-image:url(images/category-4.jpg)"><span class="card__title">Grilled Food</span></a></li><li><a class="card" href="menu.html#desserts" style="background-image:url(images/category-5.jpg)"><span class="card__title">Desserts</span></a></li><li><a class="card" href="menu.html#beverages" style="background-image:url(images/category-6.jpg)"><span class="card__title">Beverages</span></a></li></ul>
+    </section>
+    <section class="section">
+      <div class="section-head"><p class="eyebrow">Specials</p><h2 class="section-title">Special Dishes</h2></div>
+      <div class="specials"><article class="special"><img src="images/food_items/traditional-dishes/russian-pelmeni.jpg" alt="Russian Pelmeni" loading="lazy" width="900" height="675"><div class="special__body"><p class="eyebrow">Chef's special</p><h3>Russian Pelmeni</h3><p>Hand-folded dumplings, the heart of a Russian kitchen. Served with sour cream and dill.</p><a class="link-arrow" href="menu.html">See on the menu →</a></div></article><article class="special"><img src="images/food_items/traditional-dishes/golubtsy-cabbage-rolls.jpg" alt="Golubtsy (Cabbage Rolls)" loading="lazy" width="900" height="675"><div class="special__body"><p class="eyebrow">Chef's special</p><h3>Golubtsy (Cabbage Rolls)</h3><p>Slow-braised cabbage rolls in a light tomato sauce, a true home-style dish.</p><a class="link-arrow" href="menu.html">See on the menu →</a></div></article><article class="special"><img src="images/food_items/soups/fish-and-seafood-soups/ukha-fish-soup.jpg" alt="Ukha (Fish Soup)" loading="lazy" width="900" height="675"><div class="special__body"><p class="eyebrow">Chef's special</p><h3>Ukha (Fish Soup)</h3><p>A clear, aromatic fish soup cooked with potatoes, onion and fresh herbs.</p><a class="link-arrow" href="menu.html">See on the menu →</a></div></article></div>
+    </section>
+    <section class="section section--alt">
+      <div class="section-head"><p class="eyebrow">Why RestoApp</p><h2 class="section-title">Restaurant Highlights</h2></div>
+      <ul class="features">
+        <li class="feature"><span class="feature__icon" aria-hidden="true">❖</span><h3>Authentic recipes</h3><p>Traditional Russian dishes prepared the way they are made at home.</p></li>
+        <li class="feature"><span class="feature__icon" aria-hidden="true">✦</span><h3>Fresh every day</h3><p>Soups, dough and desserts are prepared fresh in our kitchen.</p></li>
+        <li class="feature"><span class="feature__icon" aria-hidden="true">❦</span><h3>Warm hospitality</h3><p>A relaxed, welcoming room for family dinners and celebrations.</p></li>
+        <li class="feature"><span class="feature__icon" aria-hidden="true">☕</span><h3>Teas &amp; drinks</h3><p>Herbal teas, kompot, mors, kissel and fresh juices.</p></li>
       </ul>
+      <div class="section__action"><a class="button" href="contact.html">Reserve a table</a></div>
     </section>
   </main>
-
-  <footer class="footer" id="contact">
+  <footer class="footer">
     <div class="footer__inner">
-      <p class="footer__brand">RestoApp — Authentic Russian Cuisine</p>
-      <p class="footer__tagline">Good Food. Good Mood.</p>
+      <div class="footer__col">
+        <p class="footer__brand">RestoApp</p>
+        <p class="footer__tagline">Good Food. Good Mood.</p>
+        <p class="footer__text">Authentic Russian cuisine, cooked with care.</p>
+      </div>
+      <div class="footer__col"><h2 class="footer__title">Explore</h2><ul class="footer__links"><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="menu.html">Our Menu</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="footer__col"><h2 class="footer__title">Visit us</h2>
+        <address class="footer__text">[Street address], [City]<br><a href="tel:+00000000000">+00 000 000 0000</a><br><a href="mailto:hello@restoapp.example">hello@restoapp.example</a></address>
+      </div>
+      <div class="footer__col"><h2 class="footer__title">Hours</h2><p class="footer__text">Mon–Thu: 12:00–22:00<br>Fri–Sun: 12:00–23:00</p></div>
     </div>
+    <p class="footer__bottom">© <span data-year>2026</span> RestoApp. All rights reserved.</p>
   </footer>
-
-  <script src="./js/script.js"></script>
+  <script src="js/script.js" defer></script>
 </body>
 </html>

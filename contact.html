@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact – Get in Touch | RestoApp</title>
+  <meta name="description" content="Contact RestoApp: address, phone, email, opening hours and an enquiry form.">
+  <meta property="og:title" content="Contact – Get in Touch | RestoApp">
+  <meta property="og:description" content="Contact RestoApp: address, phone, email, opening hours and an enquiry form.">
+  <meta property="og:image" content="images/hero-borscht.jpg">
+  <meta name="theme-color" content="#141414">
+  <link rel="icon" href="images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Montserrat:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="header">
+    <div class="header__inner">
+      <a class="logo" href="index.html" aria-label="RestoApp home">
+        <img class="logo__image" src="images/logo.png" alt="RestoApp – Authentic Russian Cuisine">
+        <span class="logo__text"><span class="logo__name">RestoApp</span><span class="logo__tagline">Good Food. Good Mood.</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span><span></span><span></span></button>
+      <nav class="nav" id="site-nav" aria-label="Main navigation"><ul class="nav__list"><li><a class="nav__link" href="index.html">Home</a></li><li><a class="nav__link" href="about.html">About Us</a></li><li><a class="nav__link" href="menu.html">Our Menu</a></li><li><a class="nav__link" href="gallery.html">Gallery</a></li><li><a class="nav__link is-active" href="contact.html" aria-current="page">Contact</a></li></ul></nav>
+      <a class="button button--small header__cta" href="contact.html">Book a table</a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="page-banner page-banner--short" style="background-image:linear-gradient(rgba(12,10,9,.65),rgba(12,10,9,.9)),url(images/category-6.jpg)">
+      <div class="page-banner__inner"><p class="eyebrow">Contact</p><h1 class="page-banner__title">Get in Touch</h1><p class="page-banner__text">We'd love to hear from you. Ask a question, plan a celebration or book a table.</p></div>
+    </section>
+    <div class="stripe" aria-hidden="true"></div>
+    <section class="section">
+      <div class="contact">
+        <div class="contact__info">
+          <h2 class="section-title section-title--left">Contact information</h2>
+          <dl class="info">
+            <div class="info__item"><dt>Address</dt><dd>[Street address], [City], [Postcode]</dd></div>
+            <div class="info__item"><dt>Phone</dt><dd><a href="tel:+00000000000">+00 000 000 0000</a></dd></div>
+            <div class="info__item"><dt>Email</dt><dd><a href="mailto:hello@restoapp.example">hello@restoapp.example</a></dd></div>
+          </dl>
+          <h3 class="contact__sub">Opening hours</h3>
+          <table class="hours"><tbody><tr><th scope="row">Monday – Thursday</th><td>12:00 – 22:00</td></tr><tr><th scope="row">Friday – Saturday</th><td>12:00 – 23:00</td></tr><tr><th scope="row">Sunday</th><td>12:00 – 21:00</td></tr></tbody></table>
+          <p class="placeholder">[Replace the address, phone, email and hours with the restaurant's real details.]</p>
+          <h3 class="contact__sub">Follow us</h3>
+          <ul class="social"><li><a href="#" aria-label="Instagram (placeholder link)">Instagram</a></li><li><a href="#" aria-label="Facebook (placeholder link)">Facebook</a></li><li><a href="#" aria-label="VK (placeholder link)">VK</a></li><li><a href="#" aria-label="Telegram (placeholder link)">Telegram</a></li></ul>
+        </div>
+        <div>
+          <form class="form" id="contact-form" novalidate>
+            <h2 class="section-title section-title--left">Send us a message</h2>
+            <div class="form__field"><label class="form__label" for="name">Full Name <span aria-hidden="true">*</span></label><input class="form__input" id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-error"><p class="form__error" id="name-error"></p></div>
+            <div class="form__field"><label class="form__label" for="email">Email Address <span aria-hidden="true">*</span></label><input class="form__input" id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error"><p class="form__error" id="email-error"></p></div>
+            <div class="form__field"><label class="form__label" for="phone">Phone Number <span class="optional">(optional)</span></label><input class="form__input" id="phone" name="phone" type="tel" autocomplete="tel" aria-describedby="phone-error"><p class="form__error" id="phone-error"></p></div>
+            <div class="form__field"><label class="form__label" for="subject">Subject <span aria-hidden="true">*</span></label><input class="form__input" id="subject" name="subject" type="text" autocomplete="off" required aria-describedby="subject-error"><p class="form__error" id="subject-error"></p></div>
+            <div class="form__field"><label class="form__label" for="message">Message <span aria-hidden="true">*</span></label><textarea class="form__input" id="message" name="message" rows="6" required aria-describedby="message-error"></textarea><p class="form__error" id="message-error"></p></div>
+            <button class="button" type="submit">Submit</button>
+          </form>
+          <div class="form__success" id="form-success" role="status" tabindex="-1" hidden>
+            <h3>Thank you, <span id="success-name"></span>!</h3>
+            <p>Your message passed validation. This demo site has no email backend yet, so nothing has been sent. Please call or email us directly until the form is connected.</p>
+            <button class="button button--ghost" type="button" id="form-reset">Send another message</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section section--alt">
+      <div class="section-head"><p class="eyebrow">Find us</p><h2 class="section-title">Location</h2></div>
+      <div class="map" role="img" aria-label="Map placeholder">
+        <p><strong>Google Maps embed placeholder</strong><br>Replace this block with your Google Maps &lt;iframe&gt; embed code (see README).</p>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__col">
+        <p class="footer__brand">RestoApp</p>
+        <p class="footer__tagline">Good Food. Good Mood.</p>
+        <p class="footer__text">Authentic Russian cuisine, cooked with care.</p>
+      </div>
+      <div class="footer__col"><h2 class="footer__title">Explore</h2><ul class="footer__links"><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="menu.html">Our Menu</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="footer__col"><h2 class="footer__title">Visit us</h2>
+        <address class="footer__text">[Street address], [City]<br><a href="tel:+00000000000">+00 000 000 0000</a><br><a href="mailto:hello@restoapp.example">hello@restoapp.example</a></address>
+      </div>
+      <div class="footer__col"><h2 class="footer__title">Hours</h2><p class="footer__text">Mon–Thu: 12:00–22:00<br>Fri–Sun: 12:00–23:00</p></div>
+    </div>
+    <p class="footer__bottom">© <span data-year>2026</span> RestoApp. All rights reserved.</p>
+  </footer>
+  <script src="js/script.js" defer></script>
+  <script src="js/contact.js" defer></script>
+</body>
+</html>
