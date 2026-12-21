@@ -3,80 +3,151 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>RestoApp – Authentic Russian Cuisine | Good Food. Good Mood.</title>
-  <meta name="description" content="RestoApp is a Russian restaurant serving borscht, pelmeni, blini, shashlik, honey cake and traditional drinks.">
-  <meta property="og:title" content="RestoApp – Authentic Russian Cuisine | Good Food. Good Mood.">
-  <meta property="og:description" content="RestoApp is a Russian restaurant serving borscht, pelmeni, blini, shashlik, honey cake and traditional drinks.">
-  <meta property="og:image" content="images/hero-borscht.jpg">
-  <meta name="theme-color" content="#141414">
-  <link rel="icon" href="images/logo.png">
+  <title>RestoApp – Russian Cuisine | Experience the Taste of Russia</title>
+  <meta name="description" content="RestoApp: authentic Russian cuisine in Russia and India. Browse the menu, customize your drinks, order now or pre-order for pickup.">
+  <meta property="og:title" content="RestoApp – Russian Cuisine | Experience the Taste of Russia">
+  <meta property="og:description" content="RestoApp: authentic Russian cuisine in Russia and India. Browse the menu, customize your drinks, order now or pre-order for pickup.">
+  <meta property="og:image" content="images/hero.jpg">
+  <meta name="theme-color" content="#6E1F2B">
+  <link rel="icon" href="images/favicon.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Montserrat:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Montserrat:wght@400;500;600&display=swap">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
+  <div class="demo-banner" data-offline-banner hidden><strong>Offline preview.</strong> The RestoApp server is not running: prices are sample data and ordering, payments and order tracking are unavailable. See README to start the server.</div>
+  <div class="utility">
+    <div class="utility__inner">
+      <button class="branch-btn" type="button" data-branch-picker aria-label="Change country and restaurant"><span data-branch-label>Choose restaurant</span> <i aria-hidden="true">▾</i></button>
+      <div class="utility__actions">
+        <a class="ulink" href="menu.html">Explore Menu</a>
+        <a class="ulink" href="preorder.html?type=immediate#checkout">Order Now</a>
+        <a class="ulink" href="preorder.html?type=preorder#checkout">Order in Advance</a>
+        <a class="ulink" href="orders.html">View My Orders</a>
+        <a class="ulink" href="orders.html#account">Account</a>
+        <a class="cart-link" href="preorder.html" aria-label="Shopping cart"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6h15l-1.5 9h-12z M6 6 5 3H2 M9 20a1 1 0 1 0 0 .01 M18 20a1 1 0 1 0 0 .01" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Cart</span><b class="cart-count" data-cart-count hidden>0</b></a>
+      </div>
+    </div>
+  </div>
   <header class="header">
     <div class="header__inner">
-      <a class="logo" href="index.html" aria-label="RestoApp home">
-        <img class="logo__image" src="images/logo.png" alt="RestoApp – Authentic Russian Cuisine">
-        <span class="logo__text"><span class="logo__name">RestoApp</span><span class="logo__tagline">Good Food. Good Mood.</span></span>
+      <a class="logo" href="index.html" aria-label="RestoApp – Russian Cuisine, home">
+        <img class="logo__image" src="images/logo-mark.png" alt="" width="52" height="52">
+        <span class="logo__text"><span class="logo__name">RestoApp</span><span class="logo__tagline">Authentic Russian Cuisine</span></span>
       </a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span><span></span><span></span></button>
-      <nav class="nav" id="site-nav" aria-label="Main navigation"><ul class="nav__list"><li><a class="nav__link is-active" href="index.html" aria-current="page">Home</a></li><li><a class="nav__link" href="about.html">About Us</a></li><li><a class="nav__link" href="menu.html">Our Menu</a></li><li><a class="nav__link" href="gallery.html">Gallery</a></li><li><a class="nav__link" href="contact.html">Contact</a></li></ul></nav>
-      <a class="button button--small header__cta" href="contact.html">Book a table</a>
+      <a class="cart-link cart-link--mobile" href="preorder.html" aria-label="Shopping cart"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6h15l-1.5 9h-12z M6 6 5 3H2 M9 20a1 1 0 1 0 0 .01 M18 20a1 1 0 1 0 0 .01" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><b class="cart-count" data-cart-count hidden>0</b></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span></span><span></span><span></span></button>
+      <nav class="nav" id="site-nav" aria-label="Main navigation">
+        <ul class="nav__list"><li><a class="nav__link is-active" href="index.html" aria-current="page">Home</a></li><li><a class="nav__link" href="about.html">About Us</a></li><li><a class="nav__link" href="menu.html">Menu</a></li><li><a class="nav__link" href="preorder.html">Pre-Orders</a></li><li><a class="nav__link" href="specialties.html">Our Specialties</a></li><li><a class="nav__link" href="gallery.html">Gallery</a></li><li><a class="nav__link" href="contact.html">Contact Us</a></li></ul>
+        <div class="nav__actions"><button class="branch-btn branch-btn--light" type="button" data-branch-picker><span data-branch-label>Choose restaurant</span> ▾</button><a class="button button--small" href="menu.html">Explore Menu</a><a class="button button--small button--forest" href="preorder.html?type=immediate#checkout">Order Now</a><a class="button button--small button--ghost" href="preorder.html?type=preorder#checkout">Order in Advance</a><a class="nav__sub" href="orders.html">View My Orders</a><a class="nav__sub" href="orders.html#account">Customer Account</a></div>
+      </nav>
     </div>
   </header>
   <main id="main">
-    <section class="hero" style="background-image:linear-gradient(90deg,rgba(12,10,9,.92) 0%,rgba(12,10,9,.7) 50%,rgba(12,10,9,.35) 100%),url(images/hero-borscht.jpg)">
-      <div class="hero__inner reveal">
-        <p class="eyebrow">RestoApp · Good Food. Good Mood.</p>
-        <h1 class="hero__title">Experience the Authentic Taste of Russia</h1>
-        <p class="hero__text">From steaming borscht and hand-made pelmeni to layered honey cake and berry mors, RestoApp brings traditional Russian recipes to a warm, welcoming table.</p>
-        <div class="hero__actions"><a class="button" href="menu.html">Explore Our Menu</a><a class="button button--ghost" href="about.html">Discover Our Story</a></div>
+
+    <section class="hero" style="background-image:linear-gradient(90deg,rgba(32,20,16,.9) 0%,rgba(32,20,16,.62) 55%,rgba(32,20,16,.2) 100%),url(images/hero.jpg)">
+      <div class="hero__inner">
+        <p class="eyebrow eyebrow--light">RestoApp · Russian Cuisine</p>
+        <h1 class="hero__title">Experience the Taste of Russia</h1>
+        <p class="hero__text">Beetroot borscht, hand-folded pelmeni, golden blini and layered medovik, prepared in the traditions of Moscow and Saint Petersburg kitchens, at our restaurants in Russia and India. Order for today, or schedule your pickup in advance.</p>
+        <div class="hero__actions"><a class="button" href="menu.html">Explore Menu</a><a class="button button--forest" href="preorder.html?type=immediate#checkout">Order Now</a><a class="button button--light" href="preorder.html?type=preorder#checkout">Pre-Order</a></div>
+        <p class="hero__branch"><button class="branch-btn branch-btn--hero" type="button" data-branch-picker><span data-branch-label>Choose restaurant</span> ▾</button></p>
       </div>
     </section>
-    <div class="stripe" aria-hidden="true"></div>
     <section class="section">
-      <div class="section-head"><p class="eyebrow">From our kitchen</p><h2 class="section-title">Featured Russian Dishes</h2><p class="section-lead">A taste of the classics our guests come back for.</p></div>
-      <ul class="dish-grid dish-grid--3"><li class="dish"><img class="dish__image" src="images/food_items/traditional-dishes/beef-stroganoff.jpg" alt="Beef Stroganoff" loading="lazy" width="900" height="675"><div class="dish__body"><h3 class="dish__name">Beef Stroganoff</h3><p class="dish__text">Tender beef strips in a creamy mushroom and sour cream sauce.</p></div></li><li class="dish"><img class="dish__image" src="images/food_items/soups/traditional-soups/borscht.jpg" alt="Borscht" loading="lazy" width="900" height="675"><div class="dish__body"><h3 class="dish__name">Borscht</h3><p class="dish__text">Beetroot soup with cabbage and beef, served with smetana.</p></div></li><li class="dish"><img class="dish__image" src="images/food_items/pancakes/traditional-blini/classic-russian-blini.jpg" alt="Classic Russian Blini" loading="lazy" width="900" height="675"><div class="dish__body"><h3 class="dish__name">Classic Russian Blini</h3><p class="dish__text">Thin, buttery traditional blini.</p></div></li><li class="dish"><img class="dish__image" src="images/food_items/grilled-food/traditional-shashlik/beef-shashlik.jpg" alt="Beef Shashlik" loading="lazy" width="900" height="675"><div class="dish__body"><h3 class="dish__name">Beef Shashlik</h3><p class="dish__text">Marinated beef skewers grilled over an open flame.</p></div></li><li class="dish"><img class="dish__image" src="images/food_items/desserts/traditional-cakes/medovik-honey-cake.jpg" alt="Medovik (Honey Cake)" loading="lazy" width="900" height="675"><div class="dish__body"><h3 class="dish__name">Medovik (Honey Cake)</h3><p class="dish__text">Layered honey cake with sour cream frosting.</p></div></li><li class="dish"><img class="dish__image" src="images/food_items/beverages/traditional-fruit-drinks/cranberry-mors.jpg" alt="Cranberry Mors" loading="lazy" width="900" height="675"><div class="dish__body"><h3 class="dish__name">Cranberry Mors</h3><p class="dish__text">Traditional berry drink, lightly sweet.</p></div></li></ul>
-      <div class="section__action"><a class="button button--ghost" href="menu.html">View the full menu</a></div>
+      <div class="split reveal">
+        <img class="split__image" src="images/gallery/kitchen-pelmeni.jpg" alt="Folding pelmeni by hand" loading="lazy" width="900" height="675">
+        <div class="split__text">
+          <p class="eyebrow">Our Cuisine</p>
+          <h2 class="section-title section-title--left">Generous, comforting, unhurried</h2>
+          <p>Russian cooking grew out of long winters and full tables: soups simmered for hours, dough folded by hand, berries and mushrooms gathered in summer and kept for the cold months. Sour cream, dill, beetroot, buckwheat and honey run through it all.</p>
+          <p>Our menu follows those traditions across six chapters, from zakuski salads and pelmeni to shashlik from the grill, tea with jam and a slice of honey cake.</p>
+          <a class="link-arrow" href="about.html">Read about our kitchen →</a>
+        </div>
+      </div>
     </section>
     <section class="section section--alt">
-      <div class="section-head"><p class="eyebrow">Browse</p><h2 class="section-title">Popular Food Categories</h2><p class="section-lead">Six categories, from hearty mains to refreshing drinks.</p></div>
-      <ul class="cards"><li><a class="card" href="menu.html#traditional-dishes" style="background-image:url(images/category-1.jpg)"><span class="card__title">Traditional Dishes</span></a></li><li><a class="card" href="menu.html#soups" style="background-image:url(images/category-2.jpg)"><span class="card__title">Soups</span></a></li><li><a class="card" href="menu.html#pancakes" style="background-image:url(images/category-3.jpg)"><span class="card__title">Pancakes</span></a></li><li><a class="card" href="menu.html#grilled-food" style="background-image:url(images/category-4.jpg)"><span class="card__title">Grilled Food</span></a></li><li><a class="card" href="menu.html#desserts" style="background-image:url(images/category-5.jpg)"><span class="card__title">Desserts</span></a></li><li><a class="card" href="menu.html#beverages" style="background-image:url(images/category-6.jpg)"><span class="card__title">Beverages</span></a></li></ul>
+      <div class="section-head"><p class="eyebrow">From the kitchen</p><h2 class="section-title">Featured Dishes</h2><p class="section-lead">Specialties of your selected restaurant.</p></div>
+      <ul class="dish-grid" id="featured"></ul>
+      <div class="section__action"><a class="button button--ghost" href="specialties.html">See all our specialties</a></div>
     </section>
     <section class="section">
-      <div class="section-head"><p class="eyebrow">Specials</p><h2 class="section-title">Special Dishes</h2></div>
-      <div class="specials"><article class="special"><img src="images/food_items/traditional-dishes/russian-pelmeni.jpg" alt="Russian Pelmeni" loading="lazy" width="900" height="675"><div class="special__body"><p class="eyebrow">Chef's special</p><h3>Russian Pelmeni</h3><p>Hand-folded dumplings, the heart of a Russian kitchen. Served with sour cream and dill.</p><a class="link-arrow" href="menu.html">See on the menu →</a></div></article><article class="special"><img src="images/food_items/traditional-dishes/golubtsy-cabbage-rolls.jpg" alt="Golubtsy (Cabbage Rolls)" loading="lazy" width="900" height="675"><div class="special__body"><p class="eyebrow">Chef's special</p><h3>Golubtsy (Cabbage Rolls)</h3><p>Slow-braised cabbage rolls in a light tomato sauce, a true home-style dish.</p><a class="link-arrow" href="menu.html">See on the menu →</a></div></article><article class="special"><img src="images/food_items/soups/fish-and-seafood-soups/ukha-fish-soup.jpg" alt="Ukha (Fish Soup)" loading="lazy" width="900" height="675"><div class="special__body"><p class="eyebrow">Chef's special</p><h3>Ukha (Fish Soup)</h3><p>A clear, aromatic fish soup cooked with potatoes, onion and fresh herbs.</p><a class="link-arrow" href="menu.html">See on the menu →</a></div></article></div>
+      <div class="section-head"><p class="eyebrow">The menu</p><h2 class="section-title">Explore Categories</h2></div>
+      <ul class="cats" id="cats"></ul>
     </section>
     <section class="section section--alt">
+      <div class="split split--reverse reveal">
+        <img class="split__image" src="images/beverages/traditional-and-herbal-teas/russian-black-tea-with-jam.jpg" alt="Russian black tea served with jam" loading="lazy" width="900" height="675">
+        <div class="split__text">
+          <p class="eyebrow">Beverages, your way</p>
+          <h2 class="section-title section-title--left">Make every drink your own</h2>
+          <p>Choose how each drink is served: hot, warm, cold or iced; from 150 ml to 500 ml; with no, less, regular or extra sugar; with your preferred milk, including almond, oat and soy; and finish with honey, lemon, fresh mint or whipped cream.</p>
+          <ul class="bev-points"><li><b>Temperature</b> Hot · Warm · Cold · Iced</li><li><b>Size</b> 150–500 ml</li><li><b>Sweetness</b> No sugar to extra</li><li><b>Add-ons</b> Honey · Lemon · Mint · Whipped cream</li></ul>
+          <a class="button" href="menu.html#beverages">Customize a drink</a>
+        </div>
+      </div>
+    </section>
+    <section class="section section--deep">
+      <div class="section-head"><p class="eyebrow eyebrow--light">Ordering</p><h2 class="section-title section-title--light">How Ordering Works</h2></div>
+      <div class="ways">
+        <div class="way"><h3>Order Now</h3><p>For today. We prepare your order for the earliest pickup time the kitchen can manage, based on preparation times and how busy we are. We never promise instant preparation.</p><a class="button button--light button--small" href="preorder.html?type=immediate#checkout">Order now</a></div>
+        <div class="way"><h3>Order in Advance</h3><p>Choose a future date and pickup time, up to two weeks ahead. Ideal for family dinners, celebrations and busy days.</p><a class="button button--light button--small" href="preorder.html?type=preorder#checkout">Pre-order</a></div>
+      </div>
+      <ol class="steps">
+        <li class="step"><span class="step__n">1</span><h3>Choose your restaurant</h3><p>Pick your country and branch. Prices are shown in that restaurant's currency.</p></li>
+        <li class="step"><span class="step__n">2</span><h3>Build your order</h3><p>Open any dish for ingredients and allergens, and customize your drinks.</p></li>
+        <li class="step"><span class="step__n">3</span><h3>Pick a time &amp; verify</h3><p>Choose an available pickup slot and confirm your mobile number with an SMS code.</p></li>
+        <li class="step"><span class="step__n">4</span><h3>Pay &amp; collect</h3><p>Pay online where available, or pay when you collect. Track your order at any time.</p></li>
+      </ol>
+    </section>
+    <section class="section">
       <div class="section-head"><p class="eyebrow">Why RestoApp</p><h2 class="section-title">Restaurant Highlights</h2></div>
-      <ul class="features">
-        <li class="feature"><span class="feature__icon" aria-hidden="true">❖</span><h3>Authentic recipes</h3><p>Traditional Russian dishes prepared the way they are made at home.</p></li>
-        <li class="feature"><span class="feature__icon" aria-hidden="true">✦</span><h3>Fresh every day</h3><p>Soups, dough and desserts are prepared fresh in our kitchen.</p></li>
-        <li class="feature"><span class="feature__icon" aria-hidden="true">❦</span><h3>Warm hospitality</h3><p>A relaxed, welcoming room for family dinners and celebrations.</p></li>
-        <li class="feature"><span class="feature__icon" aria-hidden="true">☕</span><h3>Teas &amp; drinks</h3><p>Herbal teas, kompot, mors, kissel and fresh juices.</p></li>
+      <ul class="features features--5">
+        <li class="feature reveal"><span class="feature__icon" aria-hidden="true">❖</span><h3>Authentic Russian Recipes</h3><p>Borscht, pelmeni, golubtsy and medovik, prepared the traditional way.</p></li>
+        <li class="feature reveal"><span class="feature__icon" aria-hidden="true">✦</span><h3>Freshly Prepared Food</h3><p>Every order is cooked for your pickup time.</p></li>
+        <li class="feature reveal"><span class="feature__icon" aria-hidden="true">❦</span><h3>Quality Ingredients</h3><p>Beetroot, buckwheat, dill, smetana, mushrooms and berries.</p></li>
+        <li class="feature reveal"><span class="feature__icon" aria-hidden="true">☕</span><h3>Customizable Beverages</h3><p>Temperature, size, sweetness, milk and add-ons, your way.</p></li>
+        <li class="feature reveal"><span class="feature__icon" aria-hidden="true">◷</span><h3>Convenient Advance Ordering</h3><p>Pre-order up to two weeks ahead and collect on time.</p></li>
       </ul>
-      <div class="section__action"><a class="button" href="contact.html">Reserve a table</a></div>
+    </section>
+    <section class="section section--alt" id="testimonials">
+      <div class="section-head"><p class="eyebrow">Guests</p><h2 class="section-title">What Our Guests Say</h2></div>
+      <div id="reviews"></div>
+    </section>
+    <section class="section">
+      <div class="visit">
+        <div><p class="eyebrow">Restaurant Location</p><h2 class="section-title section-title--left" data-b="name" data-empty="Visit us"></h2>
+          <dl class="info"><div class="info__item"><dt>Address</dt><dd data-b="address" data-empty="Choose a restaurant"></dd></div><div class="info__item"><dt>Phone</dt><dd><a data-b="phone" data-empty="To be announced"></a></dd></div><div class="info__item"><dt>Email</dt><dd><a data-b="email" data-empty="To be announced"></a></dd></div></dl>
+          <a class="button button--ghost" href="contact.html">Contact &amp; map</a> <button class="button button--ghost" type="button" data-branch-picker>Change restaurant</button></div>
+        <div><h3 class="contact__sub">Opening hours</h3><table class="hours"><tbody data-hours></tbody></table></div>
+      </div>
+    </section>
+    <section class="section section--alt" id="restaurants">
+      <div class="section-head"><p class="eyebrow">Russia &amp; India</p><h2 class="section-title">Our Restaurants</h2><p class="section-lead">Each restaurant has its own menu prices, currency and opening hours.</p></div>
+      <ul class="locations" data-locations></ul>
     </section>
   </main>
   <footer class="footer">
     <div class="footer__inner">
       <div class="footer__col">
         <p class="footer__brand">RestoApp</p>
-        <p class="footer__tagline">Good Food. Good Mood.</p>
-        <p class="footer__text">Authentic Russian cuisine, cooked with care.</p>
+        <p class="footer__tagline">Experience the Taste of Russia</p>
+        <p class="footer__text">Traditional Russian dishes, prepared fresh and ready for pickup at the time you choose.</p>
       </div>
-      <div class="footer__col"><h2 class="footer__title">Explore</h2><ul class="footer__links"><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="menu.html">Our Menu</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="footer__col"><h2 class="footer__title">Explore</h2><ul class="footer__links"><li><a href="menu.html">Menu</a></li><li><a href="specialties.html">Our Specialties</a></li><li><a href="preorder.html">Pre-Orders</a></li><li><a href="orders.html">Track an order</a></li><li><a href="gallery.html">Gallery</a></li></ul></div>
       <div class="footer__col"><h2 class="footer__title">Visit us</h2>
-        <address class="footer__text">[Street address], [City]<br><a href="tel:+00000000000">+00 000 000 0000</a><br><a href="mailto:hello@restoapp.example">hello@restoapp.example</a></address>
+        <p class="footer__text"><strong data-b="name" data-empty="Choose a restaurant"></strong></p><address class="footer__text"><span data-b="address"></span><br><a data-b="phone" data-empty="Phone: to be announced"></a><br><a data-b="email" data-empty="Email: to be announced"></a></address><button class="linklike linklike--light" type="button" data-branch-picker>Change restaurant</button>
       </div>
-      <div class="footer__col"><h2 class="footer__title">Hours</h2><p class="footer__text">Mon–Thu: 12:00–22:00<br>Fri–Sun: 12:00–23:00</p></div>
+      <div class="footer__col"><h2 class="footer__title">Opening hours</h2><table class="hours hours--footer"><tbody data-hours></tbody></table></div>
     </div>
-    <p class="footer__bottom">© <span data-year>2026</span> RestoApp. All rights reserved.</p>
+    <p class="footer__bottom">© <span data-year>2026</span> RestoApp – Experience the Taste of Russia · <a href="admin.html">Staff login</a></p>
   </footer>
-  <script src="js/script.js" defer></script>
+  <script src="js/config.js"></script>
+  <script src="js/menu-data.js"></script>
+  <script src="js/regional-seed.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/home.js"></script>
 </body>
 </html>

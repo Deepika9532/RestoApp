@@ -3,92 +3,109 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contact – Get in Touch | RestoApp</title>
-  <meta name="description" content="Contact RestoApp: address, phone, email, opening hours and an enquiry form.">
-  <meta property="og:title" content="Contact – Get in Touch | RestoApp">
-  <meta property="og:description" content="Contact RestoApp: address, phone, email, opening hours and an enquiry form.">
-  <meta property="og:image" content="images/hero-borscht.jpg">
-  <meta name="theme-color" content="#141414">
-  <link rel="icon" href="images/logo.png">
+  <title>Contact Us | RestoApp – Russian Cuisine</title>
+  <meta name="description" content="RestoApp address, phone, email, opening hours, map and contact form.">
+  <meta property="og:title" content="Contact Us | RestoApp – Russian Cuisine">
+  <meta property="og:description" content="RestoApp address, phone, email, opening hours, map and contact form.">
+  <meta property="og:image" content="images/hero.jpg">
+  <meta name="theme-color" content="#6E1F2B">
+  <link rel="icon" href="images/favicon.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Montserrat:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Montserrat:wght@400;500;600&display=swap">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
+  <div class="demo-banner" data-offline-banner hidden><strong>Offline preview.</strong> The RestoApp server is not running: prices are sample data and ordering, payments and order tracking are unavailable. See README to start the server.</div>
+  <div class="utility">
+    <div class="utility__inner">
+      <button class="branch-btn" type="button" data-branch-picker aria-label="Change country and restaurant"><span data-branch-label>Choose restaurant</span> <i aria-hidden="true">▾</i></button>
+      <div class="utility__actions">
+        <a class="ulink" href="menu.html">Explore Menu</a>
+        <a class="ulink" href="preorder.html?type=immediate#checkout">Order Now</a>
+        <a class="ulink" href="preorder.html?type=preorder#checkout">Order in Advance</a>
+        <a class="ulink" href="orders.html">View My Orders</a>
+        <a class="ulink" href="orders.html#account">Account</a>
+        <a class="cart-link" href="preorder.html" aria-label="Shopping cart"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6h15l-1.5 9h-12z M6 6 5 3H2 M9 20a1 1 0 1 0 0 .01 M18 20a1 1 0 1 0 0 .01" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Cart</span><b class="cart-count" data-cart-count hidden>0</b></a>
+      </div>
+    </div>
+  </div>
   <header class="header">
     <div class="header__inner">
-      <a class="logo" href="index.html" aria-label="RestoApp home">
-        <img class="logo__image" src="images/logo.png" alt="RestoApp – Authentic Russian Cuisine">
-        <span class="logo__text"><span class="logo__name">RestoApp</span><span class="logo__tagline">Good Food. Good Mood.</span></span>
+      <a class="logo" href="index.html" aria-label="RestoApp – Russian Cuisine, home">
+        <img class="logo__image" src="images/logo-mark.png" alt="" width="52" height="52">
+        <span class="logo__text"><span class="logo__name">RestoApp</span><span class="logo__tagline">Authentic Russian Cuisine</span></span>
       </a>
-      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span></span><span></span><span></span></button>
-      <nav class="nav" id="site-nav" aria-label="Main navigation"><ul class="nav__list"><li><a class="nav__link" href="index.html">Home</a></li><li><a class="nav__link" href="about.html">About Us</a></li><li><a class="nav__link" href="menu.html">Our Menu</a></li><li><a class="nav__link" href="gallery.html">Gallery</a></li><li><a class="nav__link is-active" href="contact.html" aria-current="page">Contact</a></li></ul></nav>
-      <a class="button button--small header__cta" href="contact.html">Book a table</a>
+      <a class="cart-link cart-link--mobile" href="preorder.html" aria-label="Shopping cart"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6h15l-1.5 9h-12z M6 6 5 3H2 M9 20a1 1 0 1 0 0 .01 M18 20a1 1 0 1 0 0 .01" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><b class="cart-count" data-cart-count hidden>0</b></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span></span><span></span><span></span></button>
+      <nav class="nav" id="site-nav" aria-label="Main navigation">
+        <ul class="nav__list"><li><a class="nav__link" href="index.html">Home</a></li><li><a class="nav__link" href="about.html">About Us</a></li><li><a class="nav__link" href="menu.html">Menu</a></li><li><a class="nav__link" href="preorder.html">Pre-Orders</a></li><li><a class="nav__link" href="specialties.html">Our Specialties</a></li><li><a class="nav__link" href="gallery.html">Gallery</a></li><li><a class="nav__link is-active" href="contact.html" aria-current="page">Contact Us</a></li></ul>
+        <div class="nav__actions"><button class="branch-btn branch-btn--light" type="button" data-branch-picker><span data-branch-label>Choose restaurant</span> ▾</button><a class="button button--small" href="menu.html">Explore Menu</a><a class="button button--small button--forest" href="preorder.html?type=immediate#checkout">Order Now</a><a class="button button--small button--ghost" href="preorder.html?type=preorder#checkout">Order in Advance</a><a class="nav__sub" href="orders.html">View My Orders</a><a class="nav__sub" href="orders.html#account">Customer Account</a></div>
+      </nav>
     </div>
   </header>
   <main id="main">
-    <section class="page-banner page-banner--short" style="background-image:linear-gradient(rgba(12,10,9,.65),rgba(12,10,9,.9)),url(images/category-6.jpg)">
-      <div class="page-banner__inner"><p class="eyebrow">Contact</p><h1 class="page-banner__title">Get in Touch</h1><p class="page-banner__text">We'd love to hear from you. Ask a question, plan a celebration or book a table.</p></div>
+    <section class="page-banner page-banner--short" style="background-image:linear-gradient(90deg,rgba(32,20,16,.86),rgba(32,20,16,.55)),url(images/banner-contact.jpg)">
+      <div class="page-banner__inner"><p class="eyebrow eyebrow--light">Contact Us</p><h1 class="page-banner__title">Get in Touch</h1><p class="page-banner__text">Questions about the menu, allergies, larger orders or celebrations: we are happy to help.</p></div>
     </section>
-    <div class="stripe" aria-hidden="true"></div>
     <section class="section">
       <div class="contact">
-        <div class="contact__info">
+        <div>
           <h2 class="section-title section-title--left">Contact information</h2>
           <dl class="info">
-            <div class="info__item"><dt>Address</dt><dd>[Street address], [City], [Postcode]</dd></div>
-            <div class="info__item"><dt>Phone</dt><dd><a href="tel:+00000000000">+00 000 000 0000</a></dd></div>
-            <div class="info__item"><dt>Email</dt><dd><a href="mailto:hello@restoapp.example">hello@restoapp.example</a></dd></div>
+            <div class="info__item"><dt>Restaurant</dt><dd><span data-b="name" data-empty="Choose a restaurant"></span> <button class="linklike" type="button" data-branch-picker>Change</button></dd></div>
+            <div class="info__item"><dt>Address</dt><dd data-b="address"></dd></div>
+            <div class="info__item"><dt>Phone</dt><dd><a data-b="phone" data-empty="To be announced"></a></dd></div>
+            <div class="info__item"><dt>Email</dt><dd><a data-b="email" data-empty="To be announced"></a></dd></div>
           </dl>
           <h3 class="contact__sub">Opening hours</h3>
-          <table class="hours"><tbody><tr><th scope="row">Monday – Thursday</th><td>12:00 – 22:00</td></tr><tr><th scope="row">Friday – Saturday</th><td>12:00 – 23:00</td></tr><tr><th scope="row">Sunday</th><td>12:00 – 21:00</td></tr></tbody></table>
-          <p class="placeholder">[Replace the address, phone, email and hours with the restaurant's real details.]</p>
+          <table class="hours"><tbody data-hours></tbody></table>
           <h3 class="contact__sub">Follow us</h3>
-          <ul class="social"><li><a href="#" aria-label="Instagram (placeholder link)">Instagram</a></li><li><a href="#" aria-label="Facebook (placeholder link)">Facebook</a></li><li><a href="#" aria-label="VK (placeholder link)">VK</a></li><li><a href="#" aria-label="Telegram (placeholder link)">Telegram</a></li></ul>
+          <ul class="social" id="social"></ul>
         </div>
         <div>
           <form class="form" id="contact-form" novalidate>
             <h2 class="section-title section-title--left">Send us a message</h2>
-            <div class="form__field"><label class="form__label" for="name">Full Name <span aria-hidden="true">*</span></label><input class="form__input" id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-error"><p class="form__error" id="name-error"></p></div>
-            <div class="form__field"><label class="form__label" for="email">Email Address <span aria-hidden="true">*</span></label><input class="form__input" id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error"><p class="form__error" id="email-error"></p></div>
-            <div class="form__field"><label class="form__label" for="phone">Phone Number <span class="optional">(optional)</span></label><input class="form__input" id="phone" name="phone" type="tel" autocomplete="tel" aria-describedby="phone-error"><p class="form__error" id="phone-error"></p></div>
-            <div class="form__field"><label class="form__label" for="subject">Subject <span aria-hidden="true">*</span></label><input class="form__input" id="subject" name="subject" type="text" autocomplete="off" required aria-describedby="subject-error"><p class="form__error" id="subject-error"></p></div>
+            <div class="form__field"><label class="form__label" for="name">Full name <span aria-hidden="true">*</span></label><input class="form__input" id="name" name="name" autocomplete="name" required aria-describedby="name-error"><p class="form__error" id="name-error"></p></div>
+            <div class="form__field"><label class="form__label" for="email">Email <span aria-hidden="true">*</span></label><input class="form__input" id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error"><p class="form__error" id="email-error"></p></div>
+            <div class="form__field"><label class="form__label" for="phone">Phone <small>(optional)</small></label><input class="form__input" id="phone" name="phone" type="tel" autocomplete="tel" aria-describedby="phone-error"><p class="form__error" id="phone-error"></p></div>
+            <div class="form__field"><label class="form__label" for="subject">Subject <span aria-hidden="true">*</span></label><input class="form__input" id="subject" name="subject" required aria-describedby="subject-error"><p class="form__error" id="subject-error"></p></div>
             <div class="form__field"><label class="form__label" for="message">Message <span aria-hidden="true">*</span></label><textarea class="form__input" id="message" name="message" rows="6" required aria-describedby="message-error"></textarea><p class="form__error" id="message-error"></p></div>
-            <button class="button" type="submit">Submit</button>
+            <button class="button" type="submit">Send message</button>
           </form>
-          <div class="form__success" id="form-success" role="status" tabindex="-1" hidden>
-            <h3>Thank you, <span id="success-name"></span>!</h3>
-            <p>Your message passed validation. This demo site has no email backend yet, so nothing has been sent. Please call or email us directly until the form is connected.</p>
-            <button class="button button--ghost" type="button" id="form-reset">Send another message</button>
-          </div>
+          <div class="form__success" id="form-success" role="status" tabindex="-1" hidden></div>
         </div>
       </div>
     </section>
+    <section class="section" id="restaurants">
+      <div class="section-head"><p class="eyebrow">Russia &amp; India</p><h2 class="section-title">Our Restaurants</h2><p class="section-lead">Each restaurant has its own menu prices, currency and opening hours.</p></div>
+      <ul class="locations" data-locations></ul>
+    </section>
     <section class="section section--alt">
       <div class="section-head"><p class="eyebrow">Find us</p><h2 class="section-title">Location</h2></div>
-      <div class="map" role="img" aria-label="Map placeholder">
-        <p><strong>Google Maps embed placeholder</strong><br>Replace this block with your Google Maps &lt;iframe&gt; embed code (see README).</p>
-      </div>
+      <div class="map" id="map"></div>
     </section>
   </main>
   <footer class="footer">
     <div class="footer__inner">
       <div class="footer__col">
         <p class="footer__brand">RestoApp</p>
-        <p class="footer__tagline">Good Food. Good Mood.</p>
-        <p class="footer__text">Authentic Russian cuisine, cooked with care.</p>
+        <p class="footer__tagline">Experience the Taste of Russia</p>
+        <p class="footer__text">Traditional Russian dishes, prepared fresh and ready for pickup at the time you choose.</p>
       </div>
-      <div class="footer__col"><h2 class="footer__title">Explore</h2><ul class="footer__links"><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="menu.html">Our Menu</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="footer__col"><h2 class="footer__title">Explore</h2><ul class="footer__links"><li><a href="menu.html">Menu</a></li><li><a href="specialties.html">Our Specialties</a></li><li><a href="preorder.html">Pre-Orders</a></li><li><a href="orders.html">Track an order</a></li><li><a href="gallery.html">Gallery</a></li></ul></div>
       <div class="footer__col"><h2 class="footer__title">Visit us</h2>
-        <address class="footer__text">[Street address], [City]<br><a href="tel:+00000000000">+00 000 000 0000</a><br><a href="mailto:hello@restoapp.example">hello@restoapp.example</a></address>
+        <p class="footer__text"><strong data-b="name" data-empty="Choose a restaurant"></strong></p><address class="footer__text"><span data-b="address"></span><br><a data-b="phone" data-empty="Phone: to be announced"></a><br><a data-b="email" data-empty="Email: to be announced"></a></address><button class="linklike linklike--light" type="button" data-branch-picker>Change restaurant</button>
       </div>
-      <div class="footer__col"><h2 class="footer__title">Hours</h2><p class="footer__text">Mon–Thu: 12:00–22:00<br>Fri–Sun: 12:00–23:00</p></div>
+      <div class="footer__col"><h2 class="footer__title">Opening hours</h2><table class="hours hours--footer"><tbody data-hours></tbody></table></div>
     </div>
-    <p class="footer__bottom">© <span data-year>2026</span> RestoApp. All rights reserved.</p>
+    <p class="footer__bottom">© <span data-year>2026</span> RestoApp – Experience the Taste of Russia · <a href="admin.html">Staff login</a></p>
   </footer>
-  <script src="js/script.js" defer></script>
-  <script src="js/contact.js" defer></script>
+  <script src="js/config.js"></script>
+  <script src="js/menu-data.js"></script>
+  <script src="js/regional-seed.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/contact.js"></script>
 </body>
 </html>

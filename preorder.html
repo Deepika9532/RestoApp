@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cart, Order Now & Pre-Orders | RestoApp – Russian Cuisine</title>
+  <meta name="description" content="Your cart and checkout: order now for today or pre-order for a future pickup, pay online or on pickup.">
+  <meta property="og:title" content="Cart, Order Now & Pre-Orders | RestoApp – Russian Cuisine">
+  <meta property="og:description" content="Your cart and checkout: order now for today or pre-order for a future pickup, pay online or on pickup.">
+  <meta property="og:image" content="images/hero.jpg">
+  <meta name="theme-color" content="#6E1F2B">
+  <link rel="icon" href="images/favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Montserrat:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="demo-banner" data-offline-banner hidden><strong>Offline preview.</strong> The RestoApp server is not running: prices are sample data and ordering, payments and order tracking are unavailable. See README to start the server.</div>
+  <div class="utility">
+    <div class="utility__inner">
+      <button class="branch-btn" type="button" data-branch-picker aria-label="Change country and restaurant"><span data-branch-label>Choose restaurant</span> <i aria-hidden="true">▾</i></button>
+      <div class="utility__actions">
+        <a class="ulink" href="menu.html">Explore Menu</a>
+        <a class="ulink" href="preorder.html?type=immediate#checkout">Order Now</a>
+        <a class="ulink" href="preorder.html?type=preorder#checkout">Order in Advance</a>
+        <a class="ulink" href="orders.html">View My Orders</a>
+        <a class="ulink" href="orders.html#account">Account</a>
+        <a class="cart-link" href="preorder.html" aria-label="Shopping cart"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6h15l-1.5 9h-12z M6 6 5 3H2 M9 20a1 1 0 1 0 0 .01 M18 20a1 1 0 1 0 0 .01" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Cart</span><b class="cart-count" data-cart-count hidden>0</b></a>
+      </div>
+    </div>
+  </div>
+  <header class="header">
+    <div class="header__inner">
+      <a class="logo" href="index.html" aria-label="RestoApp – Russian Cuisine, home">
+        <img class="logo__image" src="images/logo-mark.png" alt="" width="52" height="52">
+        <span class="logo__text"><span class="logo__name">RestoApp</span><span class="logo__tagline">Authentic Russian Cuisine</span></span>
+      </a>
+      <a class="cart-link cart-link--mobile" href="preorder.html" aria-label="Shopping cart"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6h15l-1.5 9h-12z M6 6 5 3H2 M9 20a1 1 0 1 0 0 .01 M18 20a1 1 0 1 0 0 .01" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><b class="cart-count" data-cart-count hidden>0</b></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span></span><span></span><span></span></button>
+      <nav class="nav" id="site-nav" aria-label="Main navigation">
+        <ul class="nav__list"><li><a class="nav__link" href="index.html">Home</a></li><li><a class="nav__link" href="about.html">About Us</a></li><li><a class="nav__link" href="menu.html">Menu</a></li><li><a class="nav__link is-active" href="preorder.html" aria-current="page">Pre-Orders</a></li><li><a class="nav__link" href="specialties.html">Our Specialties</a></li><li><a class="nav__link" href="gallery.html">Gallery</a></li><li><a class="nav__link" href="contact.html">Contact Us</a></li></ul>
+        <div class="nav__actions"><button class="branch-btn branch-btn--light" type="button" data-branch-picker><span data-branch-label>Choose restaurant</span> ▾</button><a class="button button--small" href="menu.html">Explore Menu</a><a class="button button--small button--forest" href="preorder.html?type=immediate#checkout">Order Now</a><a class="button button--small button--ghost" href="preorder.html?type=preorder#checkout">Order in Advance</a><a class="nav__sub" href="orders.html">View My Orders</a><a class="nav__sub" href="orders.html#account">Customer Account</a></div>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+
+    <section class="section section--tight">
+      <div class="section-head section-head--left"><p class="eyebrow">Ordering</p><h1 class="section-title section-title--left">Cart &amp; Checkout</h1>
+        <p class="section-lead">Order now for today, or schedule a pickup up to two weeks ahead.</p></div>
+      <ol class="progress" id="progress" aria-label="Checkout steps"><li data-step="restaurant">Restaurant</li><li data-step="cart">Cart</li><li data-step="type">Order type</li><li data-step="pickup">Pickup</li><li data-step="details">Your details</li><li data-step="review">Review &amp; pay</li><li data-step="done">Confirmed</li></ol>
+      <div class="checkout">
+        <div class="checkout__main" id="checkout" aria-live="polite"><p class="loading">Loading…</p></div>
+        <aside class="summary" id="summary" aria-label="Order summary" hidden></aside>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__col">
+        <p class="footer__brand">RestoApp</p>
+        <p class="footer__tagline">Experience the Taste of Russia</p>
+        <p class="footer__text">Traditional Russian dishes, prepared fresh and ready for pickup at the time you choose.</p>
+      </div>
+      <div class="footer__col"><h2 class="footer__title">Explore</h2><ul class="footer__links"><li><a href="menu.html">Menu</a></li><li><a href="specialties.html">Our Specialties</a></li><li><a href="preorder.html">Pre-Orders</a></li><li><a href="orders.html">Track an order</a></li><li><a href="gallery.html">Gallery</a></li></ul></div>
+      <div class="footer__col"><h2 class="footer__title">Visit us</h2>
+        <p class="footer__text"><strong data-b="name" data-empty="Choose a restaurant"></strong></p><address class="footer__text"><span data-b="address"></span><br><a data-b="phone" data-empty="Phone: to be announced"></a><br><a data-b="email" data-empty="Email: to be announced"></a></address><button class="linklike linklike--light" type="button" data-branch-picker>Change restaurant</button>
+      </div>
+      <div class="footer__col"><h2 class="footer__title">Opening hours</h2><table class="hours hours--footer"><tbody data-hours></tbody></table></div>
+    </div>
+    <p class="footer__bottom">© <span data-year>2026</span> RestoApp – Experience the Taste of Russia · <a href="admin.html">Staff login</a></p>
+  </footer>
+  <script src="js/config.js"></script>
+  <script src="js/menu-data.js"></script>
+  <script src="js/regional-seed.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/preorder.js"></script>
+</body>
+</html>

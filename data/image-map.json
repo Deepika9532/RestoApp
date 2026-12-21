@@ -1,0 +1,23 @@
+{
+ "_note": "Same dish listed under two Menu IDs: left ID shows the photo of right ID until it gets its own file. Then run: node scripts/images.js link",
+ "shared": {
+  "SP-0014": "SP-0041",
+  "SP-0020": "SP-0062",
+  "SP-0029": "SP-0030",
+  "SP-0068": "SP-0074",
+  "TD-0049": "TD-0021",
+  "TD-0054": "GF-0019",
+  "GF-0005": "GF-0019",
+  "GF-0097": "GF-0004",
+  "GF-0018": "GF-0027",
+  "TD-0051": "GF-0027",
+  "PN-0090": "PN-0101",
+  "DS-0102": "PN-0101",
+  "DS-0161": "DS-0106",
+  "DS-0114": "BV-0020",
+  "BV-0056": "BV-0061",
+  "TD-0008": "PN-0073",
+  "PN-0074": "PN-0073",
+  "DS-0093": "PN-0008"
+ }
+}

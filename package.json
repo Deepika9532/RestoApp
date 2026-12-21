@@ -1,0 +1,14 @@
+{
+  "name": "restoapp",
+  "version": "2.0.0",
+  "private": true,
+  "description": "RestoApp - Russian Cuisine: website and ordering server (no dependencies)",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node server/server.js",
+    "test": "node server/test.js",
+    "check:images": "node scripts/images.js check"
+  }
+}
